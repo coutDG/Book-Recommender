@@ -1,0 +1,28 @@
+# Source data and generated artifacts
+/data/
+artifacts/
+*.json.gz
+
+# Python and notebook caches
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# Local environments and credentials
+.venv/
+.env
+.env.*
+!.env.example
+
+# Local test state
+.pytest_cache/
+
+# Next.js build files
+node_modules/
+.next/
+.vercel
+.env*
+
+# Generated Goodreads search data (do not publish)
+/app/data/search-index.json
+

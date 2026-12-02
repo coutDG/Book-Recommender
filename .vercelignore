@@ -1,0 +1,13 @@
+/data/
+artifacts/
+backend/
+src/
+notebooks/
+tests/
+Dockerfile
+.dockerignore
+.gcloudignore
+.env
+.env.*
+*.pem
+*.key
