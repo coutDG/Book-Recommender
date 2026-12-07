@@ -2,6 +2,8 @@
 
 The browser app serves a 100,000-book content-based recommender. Next.js provides the page and API proxy. A local FastAPI worker reads SQLite metadata and the saved feature matrices, and uses embedded Qdrant for candidate retrieval. The catalogue and vector index stay on this machine.
 
+**[Open the live Book Recommender](https://book-recommender-five-pied.vercel.app/)**
+
 ## Run
 
 ```powershell
